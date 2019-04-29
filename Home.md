@@ -2,6 +2,8 @@ Welcome to the te4-slutspurt wiki!
 
 Dagbok
 
+29 April
+
 - Vad har du gjort?
 Gjort färdigt bassidan och fixat login, registering etc
 även jobbat med att fixa rubocop lint fel
