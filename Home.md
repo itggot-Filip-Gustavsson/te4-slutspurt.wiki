@@ -16,4 +16,16 @@ att när man skulle logga in och jämföra med hashen som redan fanns så var BC
 
 - Vad vill du lära dig mer om?
 
+2 Maj
 
+- Vad har du gjort?
+Fixat de sista på login/registrering, jobbat mer med rubocop fixat alla fel även börjat titta på Yardoc
+
+- Vad har du lärt dig?
+Mer om Yardoc
+
+- Vad förstod du inte / Vilka frågor har du inte fått svar på
+
+
+- Vad vill du lära dig mer om?
+Yardoc
