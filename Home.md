@@ -29,3 +29,18 @@ Mer om Yardoc
 
 - Vad vill du lära dig mer om?
 Yardoc
+
+3 Maj 
+
+- Vad har du gjort?
+Börjat jobba på binary tree
+
+- Vad har du lärt dig?
+läst upp på hur binary treefunkar och hur man ska omsätta det i praktiken
+
+- Vad förstod du inte / Vilka frågor har du inte fått svar på
+Mycket, måste läsa mer för att få det att fungera då jag försöker gå med den mest optimserade vägen
+
+- Vad vill du lära dig mer om?
+Läsa på mer om detta och man kan omsätta det till array 
+
